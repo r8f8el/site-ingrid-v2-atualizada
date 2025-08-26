@@ -9,15 +9,15 @@ export function Header() {
   return (
     <header className="bg-white shadow-sm border-b border-border/10">
       <div className="container mx-auto px-4 py-5">
-        <div className="flex items-center justify-between">
+        <div className="flex items-center justify-between gap-4">
           {/* Logo Principal */}
           <Link href="/" className="flex-shrink-0">
             <Image
               src="/images/logos/logo-principal.png"
               alt="Dra. Ingrid Gontijo - Odontopediatra"
-              width={400}
-              height={120}
-              className="h-20 sm:h-24 lg:h-28 w-auto max-w-[300px] sm:max-w-[350px] lg:max-w-[400px]"
+              width={550}
+              height={160}
+              className="h-28 sm:h-32 lg:h-36 w-auto max-w-[420px] sm:max-w-[480px] lg:max-w-[550px]"
               priority
             />
           </Link>
