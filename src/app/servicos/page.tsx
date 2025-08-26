@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
-import { Baby, Shield, Tooth, Zap, Heart, Smile, Star } from "lucide-react"
+import { Baby, Shield, Circle, Zap, Heart, Smile, Star } from "lucide-react"
 import Link from "next/link"
 
 export default function Servicos() {
@@ -44,7 +44,7 @@ export default function Servicos() {
     {
       titulo: "Tratamento de Cáries",
       descricao: "Restaurações em dentes de leite com técnicas modernas e materiais seguros, sempre de forma lúdica e confortável.",
-      icone: <Tooth className="w-8 h-8" />,
+      icone: <Circle className="w-8 h-8" />,
       detalhes: [
         "Restaurações estéticas",
         "Tratamento sem dor",
