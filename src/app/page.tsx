@@ -1,103 +1,244 @@
-import Image from "next/image";
+import Link from "next/link"
+import { Button } from "@/components/ui/button"
+import { Card, CardContent } from "@/components/ui/card"
+import { Heart, Smile, Shield, Baby, Star } from "lucide-react"
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <div className="flex flex-col">
+      {/* Hero Section */}
+      <section className="bg-gradient-to-br from-lilac-light/20 via-blue-light/10 to-cream/20 py-20">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div className="space-y-6">
+              <h1 className="text-4xl lg:text-5xl font-bold text-brand-text leading-tight">
+                Cuidando de sorrisos para toda a vida em{" "}
+                <span className="text-purple-mauve">Caldas Novas</span>
+              </h1>
+              <p className="text-xl text-blue-grey leading-relaxed">
+                Odontopediatria com amor, paciência e diversão para uma experiência sem traumas.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Button 
+                  asChild
+                  size="lg"
+                  className="bg-purple-mauve hover:bg-purple-mauve/90 text-white"
+                >
+                  <Link href="https://wa.me/5564999999999?text=Ol%C3%A1%2C%20Dra.%20Ingrid%21%20Gostaria%20de%20agendar%20uma%20consulta.">
+                    Agendar pelo WhatsApp
+                  </Link>
+                </Button>
+                <Button 
+                  asChild
+                  variant="outline"
+                  size="lg"
+                  className="border-purple-mauve text-purple-mauve hover:bg-purple-mauve hover:text-white"
+                >
+                  <Link href="/sobre">
+                    Conheça a Dra. Ingrid
+                  </Link>
+                </Button>
+              </div>
+            </div>
+            <div className="relative">
+              <div className="bg-blue-light/20 rounded-3xl p-8">
+                <div className="text-center">
+                  <div className="w-64 h-64 bg-cream/50 rounded-full mx-auto mb-4 flex items-center justify-center">
+                    <span className="text-6xl">👩‍⚕️👶</span>
+                  </div>
+                  <p className="text-blue-grey">Foto da Dra. Ingrid com bebê e criança</p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+      </section>
+
+      {/* Seção de Destaques */}
+      <section className="py-20 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl lg:text-4xl font-bold text-brand-text mb-4">
+              Um cuidado especial para cada sorriso
+            </h2>
+            <p className="text-xl text-blue-grey max-w-2xl mx-auto">
+              Transformamos cada consulta em uma experiência positiva e divertida para seu filho
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {/* Atendimento Lúdico */}
+            <Card className="border-none shadow-lg hover:shadow-xl transition-shadow">
+              <CardContent className="p-8 text-center">
+                <div className="w-16 h-16 bg-purple-mauve/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Star className="w-8 h-8 text-purple-mauve" />
+                </div>
+                <h3 className="text-lg font-semibold text-brand-text mb-3">
+                  Atendimento Lúdico
+                </h3>
+                <p className="text-blue-grey text-sm">
+                  Transformamos a consulta em uma brincadeira divertida e educativa.
+                </p>
+              </CardContent>
+            </Card>
+
+            {/* Ambiente Aconchegante */}
+            <Card className="border-none shadow-lg hover:shadow-xl transition-shadow">
+              <CardContent className="p-8 text-center">
+                <div className="w-16 h-16 bg-blue-light/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Heart className="w-8 h-8 text-blue-light" />
+                </div>
+                <h3 className="text-lg font-semibold text-brand-text mb-3">
+                  Ambiente Aconchegante
+                </h3>
+                <p className="text-blue-grey text-sm">
+                  Um espaço pensado para o conforto e a diversão dos pequenos.
+                </p>
+              </CardContent>
+            </Card>
+
+            {/* Foco em Prevenção */}
+            <Card className="border-none shadow-lg hover:shadow-xl transition-shadow">
+              <CardContent className="p-8 text-center">
+                <div className="w-16 h-16 bg-blue-grey/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Shield className="w-8 h-8 text-blue-grey" />
+                </div>
+                <h3 className="text-lg font-semibold text-brand-text mb-3">
+                  Foco em Prevenção
+                </h3>
+                <p className="text-blue-grey text-sm">
+                  Ensinando desde cedo a importância de cuidar dos dentes.
+                </p>
+              </CardContent>
+            </Card>
+
+            {/* Pré-natal Odontológico */}
+            <Card className="border-none shadow-lg hover:shadow-xl transition-shadow">
+              <CardContent className="p-8 text-center">
+                <div className="w-16 h-16 bg-cream/50 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Baby className="w-8 h-8 text-purple-mauve" />
+                </div>
+                <h3 className="text-lg font-semibold text-brand-text mb-3">
+                  Pré-natal Odontológico
+                </h3>
+                <p className="text-blue-grey text-sm">
+                  Cuidado que começa desde a gestação para uma vida saudável.
+                </p>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Seção Conheça a Dra. Ingrid */}
+      <section className="py-20 bg-lilac-light/20">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div className="order-2 lg:order-1">
+              <h2 className="text-3xl lg:text-4xl font-bold text-brand-text mb-6">
+                Conheça a Dra. Ingrid
+              </h2>
+              <p className="text-lg text-blue-grey mb-6 leading-relaxed">
+                Com anos de experiência em odontopediatria, a Dra. Ingrid Gontijo 
+                dedica sua carreira ao cuidado especializado dos sorrisos infantis. 
+                Sua filosofia é baseada no atendimento humanizado, onde cada criança 
+                se sente segura e confortável.
+              </p>
+              <p className="text-lg text-blue-grey mb-8 leading-relaxed">
+                Especialista em tornar a ida ao dentista uma experiência positiva, 
+                a Dra. Ingrid utiliza técnicas lúdicas e um ambiente acolhedor 
+                para conquistar a confiança dos pequenos pacientes.
+              </p>
+              <Button 
+                asChild
+                size="lg"
+                className="bg-purple-mauve hover:bg-purple-mauve/90 text-white"
+              >
+                <Link href="/sobre">
+                  Saiba mais sobre a Dra. Ingrid
+                </Link>
+              </Button>
+            </div>
+            <div className="order-1 lg:order-2">
+              <div className="bg-white rounded-3xl p-8 shadow-lg">
+                <div className="text-center">
+                  <div className="w-64 h-64 bg-blue-light/20 rounded-full mx-auto mb-4 flex items-center justify-center">
+                    <span className="text-6xl">👩‍⚕️👧</span>
+                  </div>
+                  <p className="text-blue-grey">Dra. Ingrid com paciente usando óculos da Minnie</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Seção de Depoimentos */}
+      <section className="py-20 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl lg:text-4xl font-bold text-brand-text mb-4">
+              O que os pais dizem
+            </h2>
+            <p className="text-xl text-blue-grey">
+              Depoimentos de famílias que confiam no nosso trabalho
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <Card className="border-none shadow-lg">
+              <CardContent className="p-8">
+                <div className="flex mb-4">
+                  {[...Array(5)].map((_, i) => (
+                    <Star key={i} className="w-5 h-5 fill-current text-yellow-400" />
+                  ))}
+                </div>
+                <p className="text-blue-grey mb-4">
+                  "Minha filha sempre teve medo de dentista, mas com a Dra. Ingrid 
+                  ela fica animada para as consultas! O atendimento é excepcional."
+                </p>
+                <div className="text-sm font-semibold text-brand-text">
+                  - Maria Silva
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="border-none shadow-lg">
+              <CardContent className="p-8">
+                <div className="flex mb-4">
+                  {[...Array(5)].map((_, i) => (
+                    <Star key={i} className="w-5 h-5 fill-current text-yellow-400" />
+                  ))}
+                </div>
+                <p className="text-blue-grey mb-4">
+                  "Profissional incrível! Transformou a experiência odontológica 
+                  do meu filho em algo divertido. Recomendo de olhos fechados!"
+                </p>
+                <div className="text-sm font-semibold text-brand-text">
+                  - João Santos
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="border-none shadow-lg">
+              <CardContent className="p-8">
+                <div className="flex mb-4">
+                  {[...Array(5)].map((_, i) => (
+                    <Star key={i} className="w-5 h-5 fill-current text-yellow-400" />
+                  ))}
+                </div>
+                <p className="text-blue-grey mb-4">
+                  "Desde o pré-natal odontológico até agora, sempre um atendimento 
+                  carinhoso e profissional. Meu bebê se sente seguro aqui."
+                </p>
+                <div className="text-sm font-semibold text-brand-text">
+                  - Ana Costa
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
     </div>
-  );
+  )
 }
