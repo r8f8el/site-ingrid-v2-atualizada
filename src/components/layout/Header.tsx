@@ -8,16 +8,16 @@ import { Button } from "@/components/ui/button"
 export function Header() {
   return (
     <header className="bg-white shadow-sm border-b border-border/10">
-      <div className="container mx-auto px-4 py-3">
+      <div className="container mx-auto px-4 py-5">
         <div className="flex items-center justify-between">
           {/* Logo Principal */}
           <Link href="/" className="flex-shrink-0">
             <Image
               src="/images/logos/logo-principal.png"
               alt="Dra. Ingrid Gontijo - Odontopediatra"
-              width={180}
-              height={60}
-              className="h-10 sm:h-12 w-auto max-w-[160px] sm:max-w-[180px]"
+              width={400}
+              height={120}
+              className="h-20 sm:h-24 lg:h-28 w-auto max-w-[300px] sm:max-w-[350px] lg:max-w-[400px]"
               priority
             />
           </Link>
@@ -27,35 +27,35 @@ export function Header() {
             <NavigationMenuList>
               <NavigationMenuItem>
                 <Link href="/" legacyBehavior passHref>
-                  <NavigationMenuLink className="text-brand-text hover:text-purple-mauve transition-colors px-3 py-2 text-sm font-medium">
+                  <NavigationMenuLink className="text-brand-text hover:text-purple-mauve transition-colors px-4 py-2 text-base font-medium">
                     Home
                   </NavigationMenuLink>
                 </Link>
               </NavigationMenuItem>
               <NavigationMenuItem>
                 <Link href="/sobre" legacyBehavior passHref>
-                  <NavigationMenuLink className="text-brand-text hover:text-purple-mauve transition-colors px-3 py-2 text-sm font-medium">
+                  <NavigationMenuLink className="text-brand-text hover:text-purple-mauve transition-colors px-4 py-2 text-base font-medium">
                     Sobre
                   </NavigationMenuLink>
                 </Link>
               </NavigationMenuItem>
               <NavigationMenuItem>
                 <Link href="/servicos" legacyBehavior passHref>
-                  <NavigationMenuLink className="text-brand-text hover:text-purple-mauve transition-colors px-3 py-2 text-sm font-medium">
+                  <NavigationMenuLink className="text-brand-text hover:text-purple-mauve transition-colors px-4 py-2 text-base font-medium">
                     Serviços
                   </NavigationMenuLink>
                 </Link>
               </NavigationMenuItem>
               <NavigationMenuItem>
                 <Link href="/galeria" legacyBehavior passHref>
-                  <NavigationMenuLink className="text-brand-text hover:text-purple-mauve transition-colors px-3 py-2 text-sm font-medium">
+                  <NavigationMenuLink className="text-brand-text hover:text-purple-mauve transition-colors px-4 py-2 text-base font-medium">
                     Galeria
                   </NavigationMenuLink>
                 </Link>
               </NavigationMenuItem>
               <NavigationMenuItem>
                 <Link href="/contato" legacyBehavior passHref>
-                  <NavigationMenuLink className="text-brand-text hover:text-purple-mauve transition-colors px-3 py-2 text-sm font-medium">
+                  <NavigationMenuLink className="text-brand-text hover:text-purple-mauve transition-colors px-4 py-2 text-base font-medium">
                     Contato
                   </NavigationMenuLink>
                 </Link>
@@ -66,8 +66,7 @@ export function Header() {
           {/* Botão CTA Principal */}
           <Button 
             asChild
-            size="sm"
-            className="bg-purple-mauve hover:bg-purple-mauve/90 text-white hidden md:flex text-sm px-4 py-2"
+            className="bg-purple-mauve hover:bg-purple-mauve/90 text-white hidden md:flex px-6 py-3 text-base font-medium"
           >
             <Link href="https://wa.me/5564999999999?text=Olá, Dra. Ingrid! Gostaria de agendar uma consulta.">
               Agendar Consulta
