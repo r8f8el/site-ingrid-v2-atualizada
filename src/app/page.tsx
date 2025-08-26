@@ -1,11 +1,19 @@
 import Link from "next/link"
+import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Heart, Smile, Shield, Baby, Star } from "lucide-react"
+import { ImageInstructions } from "@/components/ImageInstructions"
 
 export default function Home() {
   return (
     <div className="flex flex-col">
+      {/* Instruções Temporárias para Imagens */}
+      <section className="py-8 bg-orange-50">
+        <div className="container mx-auto px-4">
+          <ImageInstructions />
+        </div>
+      </section>
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-lilac-light/20 via-blue-light/10 to-cream/20 py-20">
         <div className="container mx-auto px-4">
@@ -43,10 +51,16 @@ export default function Home() {
             <div className="relative">
               <div className="bg-blue-light/20 rounded-3xl p-8">
                 <div className="text-center">
-                  <div className="w-64 h-64 bg-cream/50 rounded-full mx-auto mb-4 flex items-center justify-center">
-                    <span className="text-6xl">👩‍⚕️👶</span>
+                  <div className="relative w-80 h-80 mx-auto mb-4">
+                    <Image
+                      src="/images/fotos/dra-ingrid-bebe-crianca.jpg"
+                      alt="Dra. Ingrid com bebê e criança"
+                      fill
+                      className="rounded-full object-cover"
+                      sizes="(max-width: 768px) 100vw, 320px"
+                    />
                   </div>
-                  <p className="text-blue-grey">Foto da Dra. Ingrid com bebê e criança</p>
+                  <p className="text-blue-grey">Dra. Ingrid cuidando com carinho dos pequenos pacientes</p>
                 </div>
               </div>
             </div>
@@ -162,10 +176,16 @@ export default function Home() {
             <div className="order-1 lg:order-2">
               <div className="bg-white rounded-3xl p-8 shadow-lg">
                 <div className="text-center">
-                  <div className="w-64 h-64 bg-blue-light/20 rounded-full mx-auto mb-4 flex items-center justify-center">
-                    <span className="text-6xl">👩‍⚕️👧</span>
+                  <div className="relative w-80 h-80 mx-auto mb-4">
+                    <Image
+                      src="/images/fotos/dra-ingrid-minnie.jpg"
+                      alt="Dra. Ingrid com paciente usando óculos da Minnie"
+                      fill
+                      className="rounded-full object-cover"
+                      sizes="(max-width: 768px) 100vw, 320px"
+                    />
                   </div>
-                  <p className="text-blue-grey">Dra. Ingrid com paciente usando óculos da Minnie</p>
+                  <p className="text-blue-grey">Momentos divertidos que tornam a consulta especial</p>
                 </div>
               </div>
             </div>

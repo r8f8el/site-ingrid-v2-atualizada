@@ -1,6 +1,7 @@
 "use client"
 
 import Link from "next/link"
+import Image from "next/image"
 import { MapPin, Phone, Mail, Clock } from "lucide-react"
 
 export function Footer() {
@@ -11,9 +12,13 @@ export function Footer() {
           {/* Logo e Descrição */}
           <div className="col-span-1 md:col-span-2">
             <div className="mb-4">
-              <div className="w-16 h-16 bg-blue-light rounded-full flex items-center justify-center mb-4">
-                <span className="text-white font-bold text-lg">IG</span>
-              </div>
+              <Image
+                src="/images/logos/logo-circular.png"
+                alt="Dra. Ingrid Gontijo - Logo"
+                width={64}
+                height={64}
+                className="mb-4"
+              />
               <h3 className="text-lg font-semibold text-purple-mauve mb-2">
                 Dra. Ingrid Gontijo
               </h3>

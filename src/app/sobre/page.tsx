@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { GraduationCap, Heart, Award, Users } from "lucide-react"
+import Image from "next/image"
 import Link from "next/link"
 
 export default function Sobre() {
@@ -32,10 +33,16 @@ export default function Sobre() {
             <div className="order-1 lg:order-2">
               <div className="bg-white rounded-3xl p-8 shadow-lg">
                 <div className="text-center">
-                  <div className="w-80 h-80 bg-blue-light/20 rounded-full mx-auto mb-4 flex items-center justify-center">
-                    <span className="text-8xl">👩‍⚕️</span>
+                  <div className="relative w-80 h-80 mx-auto mb-4">
+                    <Image
+                      src="/images/fotos/dra-ingrid-minnie.jpg"
+                      alt="Dra. Ingrid Gontijo - Odontopediatra"
+                      fill
+                      className="rounded-full object-cover"
+                      sizes="(max-width: 768px) 100vw, 320px"
+                    />
                   </div>
-                  <p className="text-blue-grey">Dra. Ingrid Gontijo - Odontopediatra</p>
+                  <p className="text-blue-grey">Dra. Ingrid Gontijo - Especialista em Odontopediatria</p>
                 </div>
               </div>
             </div>

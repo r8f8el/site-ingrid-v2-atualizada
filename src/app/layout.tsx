@@ -15,6 +15,10 @@ export const metadata: Metadata = {
   title: "Dra. Ingrid Gontijo - Odontopediatra em Caldas Novas",
   description: "Odontopediatria com amor, paciência e diversão. Cuidando de sorrisos para toda a vida em Caldas Novas - GO",
   keywords: "odontopediatra, dentista infantil, Caldas Novas, odontologia infantil, Dra Ingrid Gontijo",
+  icons: {
+    icon: '/images/logos/logo-circular.png',
+    apple: '/images/logos/logo-circular.png',
+  },
 };
 
 export default function RootLayout({

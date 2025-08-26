@@ -12,11 +12,14 @@ export function Header() {
         <div className="flex items-center justify-between">
           {/* Logo Principal */}
           <Link href="/" className="flex-shrink-0">
-            <div className="text-2xl font-bold text-purple-mauve">
-              <span className="text-purple-mauve">DRA. INGRID GONTIJO</span>
-              <br />
-              <span className="text-sm text-blue-grey font-normal tracking-wide">ODONTOPEDIATRA</span>
-            </div>
+            <Image
+              src="/images/logos/logo-principal.png"
+              alt="Dra. Ingrid Gontijo - Odontopediatra"
+              width={200}
+              height={80}
+              className="h-16 w-auto"
+              priority
+            />
           </Link>
 
           {/* Menu de Navegação */}
