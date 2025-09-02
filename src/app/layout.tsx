@@ -4,6 +4,7 @@ import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
+import { ParallaxWrapper } from "@/components/layout/ParallaxWrapper";
 
 const montserrat = Montserrat({
   variable: "--font-montserrat",
@@ -31,12 +32,14 @@ export default function RootLayout({
       <body
         className={`${montserrat.variable} antialiased font-sans`}
       >
-        <Header />
-        <main className="min-h-screen">
-          {children}
-        </main>
-        <Footer />
-        <WhatsAppButton />
+        <ParallaxWrapper>
+          <Header />
+          <main className="min-h-screen">
+            {children}
+          </main>
+          <Footer />
+          <WhatsAppButton />
+        </ParallaxWrapper>
       </body>
     </html>
   );

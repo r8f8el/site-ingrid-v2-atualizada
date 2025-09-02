@@ -7,7 +7,7 @@ import { MapPin, Phone, Mail, Clock } from "lucide-react"
 export function Footer() {
   return (
     <footer className="bg-lilac-light/30 text-brand-text">
-      <div className="container mx-auto px-4 py-12">
+      <div className="container mx-auto px-4 py-10">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Logo e Descrição */}
           <div className="col-span-1 md:col-span-2">
@@ -15,16 +15,13 @@ export function Footer() {
               <Image
                 src="/images/logos/logo-circular.png"
                 alt="Dra. Ingrid Gontijo - Logo"
-                width={64}
-                height={64}
-                className="mb-4"
+                width={140}
+                height={140}
+                className="mb-4 w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 object-contain"
               />
-              <h3 className="text-lg font-semibold text-purple-mauve mb-2">
-                Dra. Ingrid Gontijo
-              </h3>
               <p className="text-blue-grey text-sm mb-4">
                 Odontopediatria com amor, paciência e diversão. 
-                Cuidando de sorrisos para toda a vida em Caldas Novas.
+                Cuidando de sorrisos para toda a vida.
               </p>
             </div>
           </div>
@@ -35,7 +32,7 @@ export function Footer() {
             <div className="space-y-3">
               <div className="flex items-center text-sm">
                 <Phone className="w-4 h-4 mr-2 text-blue-light" />
-                <span>(64) 99999-9999</span>
+                <span>(64) 99241-4928</span>
               </div>
               <div className="flex items-center text-sm">
                 <Mail className="w-4 h-4 mr-2 text-blue-light" />
@@ -59,19 +56,12 @@ export function Footer() {
               <div className="ml-6 text-blue-grey">
                 8h às 18h
               </div>
-              <div className="flex items-center mt-2">
-                <Clock className="w-4 h-4 mr-2 text-blue-light" />
-                <span>Sábado</span>
-              </div>
-              <div className="ml-6 text-blue-grey">
-                8h às 12h
-              </div>
             </div>
           </div>
         </div>
 
         {/* Menu de Links */}
-        <div className="border-t border-border/20 mt-8 pt-8">
+        <div className="border-t border-border/20 mt-8 pt-6">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <nav className="flex flex-wrap gap-6 mb-4 md:mb-0">
               <Link href="/" className="text-sm text-blue-grey hover:text-purple-mauve transition-colors">
