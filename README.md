@@ -2,30 +2,30 @@
 
 Website for Dra. Ingrid Gontijo's pediatric dentistry practice in Caldas Novas, GO.
 
-## Features
-- Modern responsive design with Tailwind CSS
-- Animated transitions with Framer Motion
-- Parallax effects with React Scroll Parallax
-- Gallery with lightbox functionality
-- WhatsApp integration
-- Mobile-friendly navigation
+## Recursos
+- Design responsivo moderno com Tailwind CSS
+- Transições animadas com Framer Motion
+- Efeitos parallax com React Scroll Parallax
+- Galeria com funcionalidade de lightbox
+- Integração com WhatsApp
+- Navegação amigável para dispositivos móveis
 
-## Technologies Used
+## Tecnologias Utilizadas
 - Next.js 15
 - TypeScript
 - Tailwind CSS
 - Framer Motion
 - React Scroll Parallax
-- shadcn/ui components
+- Componentes shadcn/ui
 
-## Deployment
-This site is ready for deployment to Vercel or similar platforms.
+## Implantação
+Este site está pronto para implantação na Vercel ou plataformas similares.
 
-## Development
-To run locally:
+## Desenvolvimento
+Para executar localmente:
 ```bash
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to view the site.
+Abra [http://localhost:3000](http://localhost:3000) para visualizar o site.
